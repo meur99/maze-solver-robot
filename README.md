@@ -1,16 +1,16 @@
 # Maze Solver Robot
 
 ## Key Specs
+This section will hold the key specifications of the robot
 
 ## Repository Layout
 
 ```text
 .
-├── LICENSES/       # Full license texts
 ├── firmware/       # Embedded code, drivers, and real-time control loops
-├── software/       # High-level stack, ROS nodes, tools, and UI
 ├── electronics/    # Schematics, PCB layouts, BOMs, and Gerbers
 ├── mechanical/     # Native CAD, STEP/STL exports, and assembly drawings
+├── tests/          # Test files and methods
 └── docs/           # Wiring diagrams, build guide, bring-up notes, and media
 ```
 
